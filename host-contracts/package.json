@@ -28,7 +28,7 @@
     "@fhevm/sdk": "^0.7.0-21",
     "@nomicfoundation/hardhat-toolbox": "5.0.0",
     "@nomicfoundation/solidity-analyzer": "0.1.2",
-    "@openzeppelin/contracts-upgradeable": "5.1.0",
+    "@openzeppelin/contracts-upgradeable": "5.4.0",
     "@openzeppelin/foundry-upgrades": "^0.3.6",
     "@openzeppelin/hardhat-upgrades": "^3.9.1",
     "@openzeppelin/upgrades-core": "^1.44.1",
