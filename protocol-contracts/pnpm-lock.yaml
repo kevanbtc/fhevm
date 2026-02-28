@@ -14,25 +14,25 @@ devDependencies:
     version: 7.28.0
   '@layerzerolabs/devtools-evm-hardhat':
     specifier: ^3.1.0
-    version: 3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.10)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
+    version: 3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.11)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
   '@layerzerolabs/eslint-config-next':
     specifier: ~2.3.39
     version: 2.3.44(typescript@5.8.3)
   '@layerzerolabs/io-devtools':
     specifier: ~0.2.0
-    version: 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+    version: 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
   '@layerzerolabs/lz-definitions':
     specifier: ^3.0.75
     version: 3.0.109
   '@layerzerolabs/lz-evm-messagelib-v2':
     specifier: ^3.0.75
-    version: 3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
+    version: 3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
   '@layerzerolabs/lz-evm-protocol-v2':
     specifier: ^3.0.75
-    version: 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
+    version: 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
   '@layerzerolabs/lz-evm-v1-0.7':
     specifier: ^3.0.75
-    version: 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)
+    version: 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)
   '@layerzerolabs/lz-v2-utilities':
     specifier: ^3.0.75
     version: 3.0.109
@@ -41,10 +41,10 @@ devDependencies:
     version: 2.0.0(@layerzerolabs/devtools-evm-hardhat@3.1.0)(@layerzerolabs/ua-devtools@4.0.0)
   '@layerzerolabs/oapp-evm':
     specifier: ^0.3.2
-    version: 0.3.2(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)
+    version: 0.3.2(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)
   '@layerzerolabs/oft-evm':
     specifier: ^3.1.3
-    version: 3.1.4(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)
+    version: 3.1.4(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)
   '@layerzerolabs/prettier-config-next':
     specifier: ^2.3.39
     version: 2.3.44
@@ -53,7 +53,7 @@ devDependencies:
     version: 3.0.109(typescript@5.8.3)
   '@layerzerolabs/test-devtools-evm-foundry':
     specifier: ~6.0.3
-    version: 6.0.3(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@layerzerolabs/oft-evm@3.1.4)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)
+    version: 6.0.3(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@layerzerolabs/oft-evm@3.1.4)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)
   '@layerzerolabs/toolbox-foundry':
     specifier: ~0.1.12
     version: 0.1.12
@@ -67,11 +67,11 @@ devDependencies:
     specifier: ^2.2.3
     version: 2.2.3(ethers@5.8.0)(hardhat@2.25.0)
   '@openzeppelin/contracts':
-    specifier: ^5.0.2
-    version: 5.3.0
+    specifier: ^5.4.0
+    version: 5.4.0
   '@openzeppelin/contracts-upgradeable':
-    specifier: ^5.0.2
-    version: 5.3.0(@openzeppelin/contracts@5.3.0)
+    specifier: ^5.6.1
+    version: 5.6.1(@openzeppelin/contracts@5.4.0)
   '@rushstack/eslint-patch':
     specifier: ^1.7.0
     version: 1.12.0
@@ -339,25 +339,25 @@ packages:
       kuler: 2.0.0
     dev: true
 
-  /@emnapi/core@1.4.3:
-    resolution: {integrity: sha512-4m62DuCE07lw01soJwPiBGC0nAww0Q+RY70VZ+n49yDIO13yyinhbWCeNnaob0lakDtWQzSdtNWzJeOJt2ma+g==}
+  /@emnapi/core@1.8.1:
+    resolution: {integrity: sha512-AvT9QFpxK0Zd8J0jopedNm+w/2fIzvtPKPjqyw9jwvBaReTTqPBk9Hixaz7KbjimP+QNz605/XnjFcDAL2pqBg==}
     requiresBuild: true
     dependencies:
-      '@emnapi/wasi-threads': 1.0.2
+      '@emnapi/wasi-threads': 1.1.0
       tslib: 2.8.1
     dev: true
     optional: true
 
-  /@emnapi/runtime@1.4.3:
-    resolution: {integrity: sha512-pBPWdu6MLKROBX05wSNKcNb++m5Er+KQ9QkB+WVM+pW2Kx9hoSrVTnu3BdkI5eBLZoKu/J6mW/B6i6bJB2ytXQ==}
+  /@emnapi/runtime@1.8.1:
+    resolution: {integrity: sha512-mehfKSMWjjNol8659Z8KxEMrdSJDDot5SXMq00dM8BN4o+CLNXQ0xH2V7EchNHV4RmbZLmmPdEaXZc5H2FXmDg==}
     requiresBuild: true
     dependencies:
       tslib: 2.8.1
     dev: true
     optional: true
 
-  /@emnapi/wasi-threads@1.0.2:
-    resolution: {integrity: sha512-5n3nTJblwRi8LlXkJ9eBzu+kZR8Yxcc7ubakyQTFzPMtIhFpUBRbsnc2Dv88IZDIbCDlBiWrknhB4Lsz7mg6BA==}
+  /@emnapi/wasi-threads@1.1.0:
+    resolution: {integrity: sha512-WI0DdZ8xFSbgMjR1sFsKABJ/C5OnRrjT06JXbZKexJGrDuPTzZdDYfFlsgcCXCyf+suG5QU2e/y1Wo2V/OapLQ==}
     requiresBuild: true
     dependencies:
       tslib: 2.8.1
@@ -389,8 +389,8 @@ packages:
       globals: 13.24.0
       ignore: 5.3.2
       import-fresh: 3.3.1
-      js-yaml: 4.1.0
-      minimatch: 3.1.2
+      js-yaml: 4.1.1
+      minimatch: 3.1.5
       strip-json-comments: 3.1.1
     transitivePeerDependencies:
       - supports-color
@@ -833,7 +833,7 @@ packages:
     dependencies:
       '@humanwhocodes/object-schema': 2.0.3
       debug: 4.4.1(supports-color@8.1.1)
-      minimatch: 3.1.2
+      minimatch: 3.1.5
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -878,7 +878,7 @@ packages:
       '@jridgewell/sourcemap-codec': 1.5.4
     dev: true
 
-  /@layerzerolabs/devtools-evm-hardhat@3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.10)(hardhat-deploy@0.12.4)(hardhat@2.25.0):
+  /@layerzerolabs/devtools-evm-hardhat@3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.11)(hardhat-deploy@0.12.4)(hardhat@2.25.0):
     resolution: {integrity: sha512-DS6KZyyUnwNB8aMnwwAAuGVHKYIxv4W24y+d/5QId/WqMcnDXHVY76SijEv9DJJoebYhuq4I7OHkDMmr+h15nA==}
     peerDependencies:
       '@ethersproject/abi': ^5.7.0
@@ -898,14 +898,14 @@ packages:
       '@ethersproject/abstract-signer': 5.8.0
       '@ethersproject/contracts': 5.8.0
       '@ethersproject/providers': 5.8.0
-      '@layerzerolabs/devtools': 1.0.0(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/devtools-evm': 2.0.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.10)(zod@3.25.71)
+      '@layerzerolabs/devtools': 1.0.1(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/devtools-evm': 2.0.1(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.11)(zod@3.25.76)
       '@layerzerolabs/export-deployments': 0.0.16
-      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
       '@layerzerolabs/lz-definitions': 3.0.109
       '@nomiclabs/hardhat-ethers': 2.2.3(ethers@5.8.0)(hardhat@2.25.0)
       '@safe-global/protocol-kit': 1.3.0(ethers@5.8.0)
-      fp-ts: 2.16.10
+      fp-ts: 2.16.11
       hardhat: 2.25.0(ts-node@10.9.2)(typescript@5.8.3)
       hardhat-deploy: 0.12.4
       micro-memoize: 4.1.3
@@ -919,8 +919,8 @@ packages:
       - utf-8-validate
     dev: true
 
-  /@layerzerolabs/devtools-evm@2.0.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.10)(zod@3.25.71):
-    resolution: {integrity: sha512-G+NADZXf1J3yfkr+6BA4icVYXAZUPimIqLLry3XKYXtrBzaKBXt2CqIJv1H6pl8zZOwDjCVqb7MEc2QoPXZORA==}
+  /@layerzerolabs/devtools-evm@2.0.1(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.11)(zod@3.25.76):
+    resolution: {integrity: sha512-Tt1I+QZu9/0Do8CXb4l3w3gNyPYbfYwU16DgrNtBorzeCNlud7irLE+VMvTzE5lWa8EakHg5cRkaxuumD1dAew==}
     peerDependencies:
       '@ethersproject/abi': ^5.7.0
       '@ethersproject/abstract-provider': ^5.7.0
@@ -944,15 +944,15 @@ packages:
       '@ethersproject/constants': 5.8.0
       '@ethersproject/contracts': 5.8.0
       '@ethersproject/providers': 5.8.0
-      '@layerzerolabs/devtools': 1.0.0(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+      '@layerzerolabs/devtools': 1.0.1(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
       '@layerzerolabs/lz-definitions': 3.0.109
       '@safe-global/api-kit': 1.3.1
       '@safe-global/protocol-kit': 1.3.0(ethers@5.8.0)
       ethers: 5.8.0
-      fp-ts: 2.16.10
+      fp-ts: 2.16.11
       p-memoize: 4.0.4
-      zod: 3.25.71
+      zod: 3.25.76
     transitivePeerDependencies:
       - bufferutil
       - encoding
@@ -960,21 +960,21 @@ packages:
       - utf-8-validate
     dev: true
 
-  /@layerzerolabs/devtools@1.0.0(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71):
-    resolution: {integrity: sha512-QuDgQGsHfpvRN/ZhgY8xtVXu/UykaecAwLubexOyQXav/sXcdequf1cO4oy+kd0thVUJ9R4dBcFJROk4rXkkxg==}
+  /@layerzerolabs/devtools@1.0.1(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76):
+    resolution: {integrity: sha512-oz7zXqGSCkuTVe5wpoFF1gNtzQmJLBwCir+t32MbTlG7jamj6Zs9LL8x8/+LXvRNMOVOabTgdIpdEgWLRNVbhg==}
     peerDependencies:
       '@ethersproject/bytes': ~5.7.0
-      '@layerzerolabs/io-devtools': ~0.2.0
+      '@layerzerolabs/io-devtools': ~0.2.1
       '@layerzerolabs/lz-definitions': ^3.0.75
       zod: ^3.22.4
     dependencies:
       '@ethersproject/bytes': 5.8.0
-      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
       '@layerzerolabs/lz-definitions': 3.0.109
       bs58: 6.0.0
-      exponential-backoff: 3.1.2
-      js-yaml: 4.1.0
-      zod: 3.25.71
+      exponential-backoff: 3.1.3
+      js-yaml: 4.1.1
+      zod: 3.25.76
     dev: true
 
   /@layerzerolabs/eslint-config-next@2.3.44(typescript@5.8.3):
@@ -1015,7 +1015,7 @@ packages:
       typescript: 5.8.3
     dev: true
 
-  /@layerzerolabs/io-devtools@0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71):
+  /@layerzerolabs/io-devtools@0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76):
     resolution: {integrity: sha512-aPlCqTwfoQm/BwX/dWvKOf5ekQTn07pHYjwnjgVwzq2RVXb6SW8onZejEktDQ8Wl9Sdu7z4zIURSvydHbSS8mw==}
     peerDependencies:
       ink: ^3.2.0
@@ -1046,7 +1046,7 @@ packages:
       table: 6.8.2
       winston: 3.17.0
       yoga-layout-prebuilt: 1.10.0
-      zod: 3.25.71
+      zod: 3.25.76
     dev: true
 
   /@layerzerolabs/lz-definitions@3.0.109:
@@ -1055,7 +1055,7 @@ packages:
       tiny-invariant: 1.3.3
     dev: true
 
-  /@layerzerolabs/lz-evm-messagelib-v2@3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4):
+  /@layerzerolabs/lz-evm-messagelib-v2@3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4):
     resolution: {integrity: sha512-9PVQAeOMtOCpBWaFqJmFBmFzLpIX5BnRetY0WtZsEjBbkvwNUVP9kHONzDbYeoePxpCOgiYhJzJD7U1j49ci8g==}
     peerDependencies:
       '@arbitrum/nitro-contracts': ^1.1.0
@@ -1075,15 +1075,15 @@ packages:
       '@axelar-network/axelar-gmp-sdk-solidity': 5.10.0
       '@chainlink/contracts-ccip': 0.7.6(ethers@5.8.0)
       '@eth-optimism/contracts': 0.6.0(ethers@5.8.0)
-      '@layerzerolabs/lz-evm-protocol-v2': 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
-      '@layerzerolabs/lz-evm-v1-0.7': 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)
-      '@openzeppelin/contracts': 5.3.0
-      '@openzeppelin/contracts-upgradeable': 5.3.0(@openzeppelin/contracts@5.3.0)
+      '@layerzerolabs/lz-evm-protocol-v2': 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
+      '@layerzerolabs/lz-evm-v1-0.7': 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)
+      '@openzeppelin/contracts': 5.4.0
+      '@openzeppelin/contracts-upgradeable': 5.6.1(@openzeppelin/contracts@5.4.0)
       hardhat-deploy: 0.12.4
       solidity-bytes-utils: 0.8.4
     dev: true
 
-  /@layerzerolabs/lz-evm-protocol-v2@3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4):
+  /@layerzerolabs/lz-evm-protocol-v2@3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4):
     resolution: {integrity: sha512-nmae6Pun5eF87RqR1JIl9X32k8m78bYITvl2yv6+ZS5ep/GJ0H1O9xQ8fbW8Ejo9cuuyt32x+xRHMn8rTwGj4Q==}
     peerDependencies:
       '@openzeppelin/contracts': ^4.8.1 || ^5.0.0
@@ -1091,8 +1091,8 @@ packages:
       hardhat-deploy: ^0.12.1
       solidity-bytes-utils: ^0.8.0
     dependencies:
-      '@openzeppelin/contracts': 5.3.0
-      '@openzeppelin/contracts-upgradeable': 5.3.0(@openzeppelin/contracts@5.3.0)
+      '@openzeppelin/contracts': 5.4.0
+      '@openzeppelin/contracts-upgradeable': 5.6.1(@openzeppelin/contracts@5.4.0)
       hardhat-deploy: 0.12.4
       solidity-bytes-utils: 0.8.4
     dev: true
@@ -1119,15 +1119,15 @@ packages:
       - utf-8-validate
     dev: true
 
-  /@layerzerolabs/lz-evm-v1-0.7@3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4):
+  /@layerzerolabs/lz-evm-v1-0.7@3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4):
     resolution: {integrity: sha512-d19CwifiA6zwcsLSMXZW3Lhk+CfYN9IwwCT7lFlv1+KBgHoDRUbVO4dg/N0vZ/sIU/c/6bZ1QviUjb84SOySEg==}
     peerDependencies:
       '@openzeppelin/contracts': 3.4.2-solc-0.7 || ^3.4.2 || ^4.0.0 || ^5.0.0
       '@openzeppelin/contracts-upgradeable': 3.4.2-solc-0.7 || ^3.4.2 || ^4.0.0 || ^5.0.0
       hardhat-deploy: ^0.12.1
     dependencies:
-      '@openzeppelin/contracts': 5.3.0
-      '@openzeppelin/contracts-upgradeable': 5.3.0(@openzeppelin/contracts@5.3.0)
+      '@openzeppelin/contracts': 5.4.0
+      '@openzeppelin/contracts-upgradeable': 5.6.1(@openzeppelin/contracts@5.4.0)
       hardhat-deploy: 0.12.4
     dev: true
 
@@ -1150,11 +1150,11 @@ packages:
       '@layerzerolabs/devtools-evm-hardhat': ~3.1.0
       '@layerzerolabs/ua-devtools': ~4.0.0
     dependencies:
-      '@layerzerolabs/devtools-evm-hardhat': 3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.10)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
-      '@layerzerolabs/ua-devtools': 4.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.71)
+      '@layerzerolabs/devtools-evm-hardhat': 3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.11)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
+      '@layerzerolabs/ua-devtools': 4.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.76)
     dev: true
 
-  /@layerzerolabs/oapp-evm@0.3.2(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0):
+  /@layerzerolabs/oapp-evm@0.3.2(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0):
     resolution: {integrity: sha512-QqazLEl9KEPsipU/3m5eFDhyse+sG4bO2FWUEf/Kuee4JW6P3iIBI9wg0QfalUqLj0HL0ChFHL3yRTZVqzxrww==}
     peerDependencies:
       '@layerzerolabs/lz-evm-messagelib-v2': ^3.0.75
@@ -1163,18 +1163,18 @@ packages:
       '@openzeppelin/contracts': ^4.8.1 || ^5.0.0
       '@openzeppelin/contracts-upgradeable': ^4.8.1 || ^5.0.0
     dependencies:
-      '@layerzerolabs/lz-evm-messagelib-v2': 3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
-      '@layerzerolabs/lz-evm-protocol-v2': 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
-      '@layerzerolabs/lz-evm-v1-0.7': 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)
-      '@openzeppelin/contracts': 5.3.0
-      '@openzeppelin/contracts-upgradeable': 5.3.0(@openzeppelin/contracts@5.3.0)
+      '@layerzerolabs/lz-evm-messagelib-v2': 3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
+      '@layerzerolabs/lz-evm-protocol-v2': 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
+      '@layerzerolabs/lz-evm-v1-0.7': 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)
+      '@openzeppelin/contracts': 5.4.0
+      '@openzeppelin/contracts-upgradeable': 5.6.1(@openzeppelin/contracts@5.4.0)
       ethers: 5.8.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
     dev: true
 
-  /@layerzerolabs/oft-evm@3.1.4(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0):
+  /@layerzerolabs/oft-evm@3.1.4(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0):
     resolution: {integrity: sha512-jxuEXtzAv2x/ZErBtg6OI6rxq4KyMamPgy8+r3/AQ5uD4Ih2Sd51mBIebpzueJKqMk7MNdOauLfYRRK6tOFWXQ==}
     peerDependencies:
       '@layerzerolabs/lz-evm-messagelib-v2': ^3.0.75
@@ -1184,12 +1184,12 @@ packages:
       '@openzeppelin/contracts': ^4.8.1 || ^5.0.0
       '@openzeppelin/contracts-upgradeable': ^4.8.1 || ^5.0.0
     dependencies:
-      '@layerzerolabs/lz-evm-messagelib-v2': 3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
-      '@layerzerolabs/lz-evm-protocol-v2': 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
-      '@layerzerolabs/lz-evm-v1-0.7': 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)
-      '@layerzerolabs/oapp-evm': 0.3.2(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)
-      '@openzeppelin/contracts': 5.3.0
-      '@openzeppelin/contracts-upgradeable': 5.3.0(@openzeppelin/contracts@5.3.0)
+      '@layerzerolabs/lz-evm-messagelib-v2': 3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
+      '@layerzerolabs/lz-evm-protocol-v2': 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
+      '@layerzerolabs/lz-evm-v1-0.7': 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)
+      '@layerzerolabs/oapp-evm': 0.3.2(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)
+      '@openzeppelin/contracts': 5.4.0
+      '@openzeppelin/contracts-upgradeable': 5.6.1(@openzeppelin/contracts@5.4.0)
     dev: true
 
   /@layerzerolabs/prettier-config-next@2.3.44:
@@ -1200,7 +1200,7 @@ packages:
       prettier-plugin-solidity: 1.4.3(prettier@3.6.2)
     dev: true
 
-  /@layerzerolabs/protocol-devtools-evm@4.0.0(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.71):
+  /@layerzerolabs/protocol-devtools-evm@4.0.0(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.76):
     resolution: {integrity: sha512-JC61OazTsBnSZ5kaE5+0ajCLzom+CqsUN9Zkqwdg9RQtYdUWer0CmOgUzKjr5RYPmv00R5+pM5AbeWJBztPdKg==}
     peerDependencies:
       '@ethersproject/abstract-provider': ^5.7.0
@@ -1222,16 +1222,16 @@ packages:
       '@ethersproject/constants': 5.8.0
       '@ethersproject/contracts': 5.8.0
       '@ethersproject/providers': 5.8.0
-      '@layerzerolabs/devtools': 1.0.0(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/devtools-evm': 2.0.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.10)(zod@3.25.71)
-      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+      '@layerzerolabs/devtools': 1.0.1(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/devtools-evm': 2.0.1(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.11)(zod@3.25.76)
+      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
       '@layerzerolabs/lz-definitions': 3.0.109
-      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
+      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
       p-memoize: 4.0.4
-      zod: 3.25.71
+      zod: 3.25.76
     dev: true
 
-  /@layerzerolabs/protocol-devtools@2.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71):
+  /@layerzerolabs/protocol-devtools@2.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76):
     resolution: {integrity: sha512-Wae/QAZSvKQpL5EfzNMTFElI6msmJ2YwFofsmYLuQbfHWneuhWNhWB1iy655upiwstFq5Oer/Jft0y/YOgh1PQ==}
     peerDependencies:
       '@layerzerolabs/devtools': ~1.0.0
@@ -1239,10 +1239,10 @@ packages:
       '@layerzerolabs/lz-definitions': ^3.0.75
       zod: ^3.22.4
     dependencies:
-      '@layerzerolabs/devtools': 1.0.0(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+      '@layerzerolabs/devtools': 1.0.1(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
       '@layerzerolabs/lz-definitions': 3.0.109
-      zod: 3.25.71
+      zod: 3.25.76
     dev: true
 
   /@layerzerolabs/solhint-config@3.0.109(typescript@5.8.3):
@@ -1253,7 +1253,7 @@ packages:
       - typescript
     dev: true
 
-  /@layerzerolabs/test-devtools-evm-foundry@6.0.3(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@layerzerolabs/oft-evm@3.1.4)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0):
+  /@layerzerolabs/test-devtools-evm-foundry@6.0.3(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@layerzerolabs/oft-evm@3.1.4)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0):
     resolution: {integrity: sha512-yJQzxcW2mVwnSB4vGmUfxDbR0K72f3jf+An6swmTXXrMvtZ5v9mKOUhN40c3mmrUq+/FJtvg+5sJCll37r369A==}
     peerDependencies:
       '@layerzerolabs/lz-evm-messagelib-v2': ^3.0.75
@@ -1264,13 +1264,13 @@ packages:
       '@openzeppelin/contracts': ^4.9.5 || ^5.0.0
       '@openzeppelin/contracts-upgradeable': ^4.9.5 || ^5.0.0
     dependencies:
-      '@layerzerolabs/lz-evm-messagelib-v2': 3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
-      '@layerzerolabs/lz-evm-protocol-v2': 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
-      '@layerzerolabs/lz-evm-v1-0.7': 3.0.109(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)(hardhat-deploy@0.12.4)
-      '@layerzerolabs/oapp-evm': 0.3.2(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)
-      '@layerzerolabs/oft-evm': 3.1.4(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@openzeppelin/contracts-upgradeable@5.3.0)(@openzeppelin/contracts@5.3.0)
-      '@openzeppelin/contracts': 5.3.0
-      '@openzeppelin/contracts-upgradeable': 5.3.0(@openzeppelin/contracts@5.3.0)
+      '@layerzerolabs/lz-evm-messagelib-v2': 3.0.109(@axelar-network/axelar-gmp-sdk-solidity@5.10.0)(@chainlink/contracts-ccip@0.7.6)(@eth-optimism/contracts@0.6.0)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
+      '@layerzerolabs/lz-evm-protocol-v2': 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)(solidity-bytes-utils@0.8.4)
+      '@layerzerolabs/lz-evm-v1-0.7': 3.0.109(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)(hardhat-deploy@0.12.4)
+      '@layerzerolabs/oapp-evm': 0.3.2(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)
+      '@layerzerolabs/oft-evm': 3.1.4(@layerzerolabs/lz-evm-messagelib-v2@3.0.109)(@layerzerolabs/lz-evm-protocol-v2@3.0.109)(@layerzerolabs/lz-evm-v1-0.7@3.0.109)(@layerzerolabs/oapp-evm@0.3.2)(@openzeppelin/contracts-upgradeable@5.6.1)(@openzeppelin/contracts@5.4.0)
+      '@openzeppelin/contracts': 5.4.0
+      '@openzeppelin/contracts-upgradeable': 5.6.1(@openzeppelin/contracts@5.4.0)
     dev: true
 
   /@layerzerolabs/test-devtools-evm-hardhat@0.5.2(hardhat@2.25.0)(solidity-bytes-utils@0.8.4):
@@ -1300,23 +1300,23 @@ packages:
       '@ethersproject/bytes': 5.8.0
       '@ethersproject/contracts': 5.8.0
       '@ethersproject/hash': 5.8.0
-      '@layerzerolabs/devtools': 1.0.0(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/devtools-evm': 2.0.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.10)(zod@3.25.71)
-      '@layerzerolabs/devtools-evm-hardhat': 3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.10)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
-      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+      '@layerzerolabs/devtools': 1.0.1(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/devtools-evm': 2.0.1(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.11)(zod@3.25.76)
+      '@layerzerolabs/devtools-evm-hardhat': 3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.11)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
+      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
       '@layerzerolabs/lz-definitions': 3.0.109
       '@layerzerolabs/lz-evm-sdk-v1': 3.0.109
       '@layerzerolabs/lz-evm-sdk-v2': 3.0.109
       '@layerzerolabs/lz-v2-utilities': 3.0.109
-      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/protocol-devtools-evm': 4.0.0(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.71)
+      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/protocol-devtools-evm': 4.0.0(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.76)
       '@layerzerolabs/test-devtools-evm-hardhat': 0.5.2(hardhat@2.25.0)(solidity-bytes-utils@0.8.4)
-      '@layerzerolabs/ua-devtools': 4.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.71)
-      '@layerzerolabs/ua-devtools-evm': 6.0.0(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools@4.0.0)(zod@3.25.71)
-      '@layerzerolabs/ua-devtools-evm-hardhat': 8.0.0(@ethersproject/abi@5.8.0)(@ethersproject/bytes@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/hash@5.8.0)(@layerzerolabs/devtools-evm-hardhat@3.1.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools-evm@6.0.0)(@layerzerolabs/ua-devtools@4.0.0)(ethers@5.8.0)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
+      '@layerzerolabs/ua-devtools': 4.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.76)
+      '@layerzerolabs/ua-devtools-evm': 6.0.0(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools@4.0.0)(zod@3.25.76)
+      '@layerzerolabs/ua-devtools-evm-hardhat': 8.0.0(@ethersproject/abi@5.8.0)(@ethersproject/bytes@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/hash@5.8.0)(@layerzerolabs/devtools-evm-hardhat@3.1.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools-evm@6.0.0)(@layerzerolabs/ua-devtools@4.0.0)(ethers@5.8.0)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
       '@nomicfoundation/hardhat-ethers': 3.0.9(ethers@5.8.0)(hardhat@2.25.0)
       ethers: 5.8.0
-      fp-ts: 2.16.10
+      fp-ts: 2.16.11
       hardhat: 2.25.0(ts-node@10.9.2)(typescript@5.8.3)
       hardhat-deploy: 0.12.4
       ink: 3.2.0(react@17.0.2)
@@ -1324,7 +1324,7 @@ packages:
       ink-table: 3.1.0(ink@3.2.0)(react@17.0.2)
       react: 17.0.2
       yoga-layout-prebuilt: 1.10.0
-      zod: 3.25.71
+      zod: 3.25.76
     transitivePeerDependencies:
       - '@ethersproject/abstract-provider'
       - '@ethersproject/abstract-signer'
@@ -1340,7 +1340,7 @@ packages:
       - utf-8-validate
     dev: true
 
-  /@layerzerolabs/ua-devtools-evm-hardhat@8.0.0(@ethersproject/abi@5.8.0)(@ethersproject/bytes@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/hash@5.8.0)(@layerzerolabs/devtools-evm-hardhat@3.1.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools-evm@6.0.0)(@layerzerolabs/ua-devtools@4.0.0)(ethers@5.8.0)(hardhat-deploy@0.12.4)(hardhat@2.25.0):
+  /@layerzerolabs/ua-devtools-evm-hardhat@8.0.0(@ethersproject/abi@5.8.0)(@ethersproject/bytes@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/hash@5.8.0)(@layerzerolabs/devtools-evm-hardhat@3.1.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools-evm@6.0.0)(@layerzerolabs/ua-devtools@4.0.0)(ethers@5.8.0)(hardhat-deploy@0.12.4)(hardhat@2.25.0):
     resolution: {integrity: sha512-NAN7STKBD3fLwgvEoxDE7kCFz/pFJWg5vx3cFKMgMWHCo+XBtc7cL9dWQQTZsl90/WK0U7s4fFTxQS4HWpMCNA==}
     peerDependencies:
       '@ethersproject/abi': ^5.7.0
@@ -1364,15 +1364,15 @@ packages:
       '@ethersproject/bytes': 5.8.0
       '@ethersproject/contracts': 5.8.0
       '@ethersproject/hash': 5.8.0
-      '@layerzerolabs/devtools': 1.0.0(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/devtools-evm': 2.0.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.10)(zod@3.25.71)
-      '@layerzerolabs/devtools-evm-hardhat': 3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.10)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
-      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+      '@layerzerolabs/devtools': 1.0.1(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/devtools-evm': 2.0.1(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.11)(zod@3.25.76)
+      '@layerzerolabs/devtools-evm-hardhat': 3.1.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@nomiclabs/hardhat-ethers@2.2.3)(ethers@5.8.0)(fp-ts@2.16.11)(hardhat-deploy@0.12.4)(hardhat@2.25.0)
+      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
       '@layerzerolabs/lz-definitions': 3.0.109
-      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/protocol-devtools-evm': 4.0.0(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.71)
-      '@layerzerolabs/ua-devtools': 4.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.71)
-      '@layerzerolabs/ua-devtools-evm': 6.0.0(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools@4.0.0)(zod@3.25.71)
+      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/protocol-devtools-evm': 4.0.0(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.76)
+      '@layerzerolabs/ua-devtools': 4.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.76)
+      '@layerzerolabs/ua-devtools-evm': 6.0.0(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools@4.0.0)(zod@3.25.76)
       ethers: 5.8.0
       hardhat: 2.25.0(ts-node@10.9.2)(typescript@5.8.3)
       hardhat-deploy: 0.12.4
@@ -1380,7 +1380,7 @@ packages:
       typescript: 5.8.3
     dev: true
 
-  /@layerzerolabs/ua-devtools-evm@6.0.0(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools@4.0.0)(zod@3.25.71):
+  /@layerzerolabs/ua-devtools-evm@6.0.0(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools-evm@4.0.0)(@layerzerolabs/protocol-devtools@2.0.0)(@layerzerolabs/ua-devtools@4.0.0)(zod@3.25.76):
     resolution: {integrity: sha512-ZZ+etQSjFephVv4XOG7fK9ldWHuN6FgbMZjcQmMincXIGA62oz30EEdA219YzsRl1pvEUvcKO1PMD1gZjlt8qA==}
     peerDependencies:
       '@ethersproject/constants': ^5.7.0
@@ -1397,19 +1397,19 @@ packages:
     dependencies:
       '@ethersproject/constants': 5.8.0
       '@ethersproject/contracts': 5.8.0
-      '@layerzerolabs/devtools': 1.0.0(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/devtools-evm': 2.0.0(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.10)(zod@3.25.71)
-      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+      '@layerzerolabs/devtools': 1.0.1(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/devtools-evm': 2.0.1(@ethersproject/abi@5.8.0)(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/address@5.7.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(fp-ts@2.16.11)(zod@3.25.76)
+      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
       '@layerzerolabs/lz-definitions': 3.0.109
       '@layerzerolabs/lz-v2-utilities': 3.0.109
-      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/protocol-devtools-evm': 4.0.0(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.0)(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.71)
-      '@layerzerolabs/ua-devtools': 4.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.71)
+      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/protocol-devtools-evm': 4.0.0(@ethersproject/abstract-provider@5.8.0)(@ethersproject/abstract-signer@5.8.0)(@ethersproject/bignumber@5.8.0)(@ethersproject/constants@5.8.0)(@ethersproject/contracts@5.8.0)(@ethersproject/providers@5.8.0)(@layerzerolabs/devtools-evm@2.0.1)(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.76)
+      '@layerzerolabs/ua-devtools': 4.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.76)
       p-memoize: 4.0.4
-      zod: 3.25.71
+      zod: 3.25.76
     dev: true
 
-  /@layerzerolabs/ua-devtools@4.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.71):
+  /@layerzerolabs/ua-devtools@4.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(@layerzerolabs/lz-v2-utilities@3.0.109)(@layerzerolabs/protocol-devtools@2.0.0)(zod@3.25.76):
     resolution: {integrity: sha512-/qw4eGsE8sfg3v0yLu1vD3EXvwKCKC1AKuFAAOfSTYWraYqc8seFdC5rNEQfVj8DohiRbTLlul/qXqySr48atg==}
     peerDependencies:
       '@layerzerolabs/devtools': ~1.0.0
@@ -1419,25 +1419,25 @@ packages:
       '@layerzerolabs/protocol-devtools': ~2.0.0
       zod: ^3.22.4
     dependencies:
-      '@layerzerolabs/devtools': 1.0.0(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.71)
+      '@layerzerolabs/devtools': 1.0.1(@ethersproject/bytes@5.8.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      '@layerzerolabs/io-devtools': 0.2.0(ink-gradient@2.0.0)(ink-table@3.1.0)(ink@3.2.0)(react@17.0.2)(yoga-layout-prebuilt@1.10.0)(zod@3.25.76)
       '@layerzerolabs/lz-definitions': 3.0.109
       '@layerzerolabs/lz-v2-utilities': 3.0.109
-      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.0)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.71)
-      zod: 3.25.71
+      '@layerzerolabs/protocol-devtools': 2.0.0(@layerzerolabs/devtools@1.0.1)(@layerzerolabs/io-devtools@0.2.0)(@layerzerolabs/lz-definitions@3.0.109)(zod@3.25.76)
+      zod: 3.25.76
     dev: true
 
   /@mdn/browser-compat-data@5.7.6:
     resolution: {integrity: sha512-7xdrMX0Wk7grrTZQwAoy1GkvPMFoizStUoL+VmtUkAxegbCCec+3FKwOM6yc/uGU5+BEczQHXAlWiqvM8JeENg==}
     dev: true
 
-  /@napi-rs/wasm-runtime@0.2.11:
-    resolution: {integrity: sha512-9DPkXtvHydrcOsopiYpUgPHpmj0HWZKMUnL2dZqpvC42lsratuBG06V5ipyno0fUek5VlFsNQ+AcFATSrJXgMA==}
+  /@napi-rs/wasm-runtime@0.2.12:
+    resolution: {integrity: sha512-ZVWUcfwY4E/yPitQJl481FjFo3K22D6qF0DuFH6Y/nbnE11GY5uguDxZMGXPQ8WQ0128MXQD7TnfHyK4oWoIJQ==}
     requiresBuild: true
     dependencies:
-      '@emnapi/core': 1.4.3
-      '@emnapi/runtime': 1.4.3
-      '@tybys/wasm-util': 0.9.0
+      '@emnapi/core': 1.8.1
+      '@emnapi/runtime': 1.8.1
+      '@tybys/wasm-util': 0.10.1
     dev: true
     optional: true
 
@@ -1641,12 +1641,12 @@ packages:
     resolution: {integrity: sha512-+wuegAMaLcZnLCJIvrVUDzA9z/Wp93f0Dla/4jJvIhijRrPabjQbZe6fWiECLaJyfn5ci9fqf9vTw3xpQOad2A==}
     dev: true
 
-  /@openzeppelin/contracts-upgradeable@5.3.0(@openzeppelin/contracts@5.3.0):
-    resolution: {integrity: sha512-yVzSSyTMWO6rapGI5tuqkcLpcGGXA0UA1vScyV5EhE5yw8By3Ewex9rDUw8lfVw0iTkvR/egjfcW5vpk03lqZg==}
+  /@openzeppelin/contracts-upgradeable@5.6.1(@openzeppelin/contracts@5.4.0):
+    resolution: {integrity: sha512-n4a/vfRs114lXyUdYg7pyY8LvFKWvCDF5lEcRRAVxap8g6ZEdLqm+9tmt2zTtRHcNMxTYp9y5t6KBof4tHp7Og==}
     peerDependencies:
-      '@openzeppelin/contracts': 5.3.0
+      '@openzeppelin/contracts': 5.6.1
     dependencies:
-      '@openzeppelin/contracts': 5.3.0
+      '@openzeppelin/contracts': 5.4.0
     dev: true
 
   /@openzeppelin/contracts@3.4.2:
@@ -1657,8 +1657,8 @@ packages:
     resolution: {integrity: sha512-tDBopO1c98Yk7Cv/PZlHqrvtVjlgK5R4J6jxLwoO7qxK4xqOiZG+zSkIvGFpPZ0ikc3QOED3plgdqjgNTnBc7g==}
     dev: true
 
-  /@openzeppelin/contracts@5.3.0:
-    resolution: {integrity: sha512-zj/KGoW7zxWUE8qOI++rUM18v+VeLTTzKs/DJFkSzHpQFPD/jKKF0TrMxBfGLl3kpdELCNccvB3zmofSzm4nlA==}
+  /@openzeppelin/contracts@5.4.0:
+    resolution: {integrity: sha512-eCYgWnLg6WO+X52I16TZt8uEjbtdkgLC0SUX/xnAksjjrQI4Xfn4iBRoI5j55dmlOhDv1Y7BoR3cU7e3WWhC6A==}
     dev: true
 
   /@pkgr/core@0.2.7:
@@ -1903,8 +1903,8 @@ packages:
     resolution: {integrity: sha512-vxhUy4J8lyeyinH7Azl1pdd43GJhZH/tP2weN8TntQblOY+A0XbT8DJk1/oCPuOOyg/Ja757rG0CgHcWC8OfMA==}
     dev: true
 
-  /@tybys/wasm-util@0.9.0:
-    resolution: {integrity: sha512-6+7nlbMVX/PVDCwaIQ8nTOPveOcFLSt8GcXdx8hD0bt39uWxYT88uXzqTd4fTvqta7oeUJqudepapKNt2DYJFw==}
+  /@tybys/wasm-util@0.10.1:
+    resolution: {integrity: sha512-9tTaPJLSiejZKx+Bmog4uSubteqTvFrVrURwkmHixBo0G4seD0zUxp98E1DzUBJxLQ3NPwXrGKDiVjwx/DpPsg==}
     requiresBuild: true
     dependencies:
       tslib: 2.8.1
@@ -2133,7 +2133,7 @@ packages:
       debug: 4.4.1(supports-color@8.1.1)
       globby: 11.1.0
       is-glob: 4.0.3
-      minimatch: 9.0.5
+      minimatch: 9.0.9
       semver: 7.7.2
       ts-api-utils: 1.4.3(typescript@5.8.3)
       typescript: 5.8.3
@@ -2323,7 +2323,7 @@ packages:
     cpu: [wasm32]
     requiresBuild: true
     dependencies:
-      '@napi-rs/wasm-runtime': 0.2.11
+      '@napi-rs/wasm-runtime': 0.2.12
     dev: true
     optional: true
 
@@ -3158,7 +3158,7 @@ packages:
     hasBin: true
     dependencies:
       chalk: 4.1.2
-      lodash: 4.17.21
+      lodash: 4.17.23
       rxjs: 7.8.2
       shell-quote: 1.8.3
       supports-color: 8.1.1
@@ -3220,6 +3220,10 @@ packages:
     resolution: {integrity: sha512-3lqz5YjWTYnW6dlDa5TLaTCcShfar1e40rmcJVwCBJC6mWlFuj0eCHIElmG1g5kyuJ/GD+8Wn4FFCcz4gJPfaQ==}
     dev: true
 
+  /core-util-is@1.0.3:
+    resolution: {integrity: sha512-ZQBvi1DcpJ4GDqanjucZ2Hj3wEO5pZDS89BWbkcrvdxksJorwUDDZamX9ldFkp9aw2lmBDLgkObEA4DWNJ9FYQ==}
+    dev: true
+
   /cors@2.8.5:
     resolution: {integrity: sha512-KIHbLJqu73RGr/hnbrO9uBeixNGuvSQjul/jdFvS/KFSIH1hWVd1ng7zOHx+YrEfInLG7q4n6GHQ9cDtxv/P6g==}
     engines: {node: '>= 0.10'}
@@ -3238,7 +3242,7 @@ packages:
         optional: true
     dependencies:
       import-fresh: 3.3.1
-      js-yaml: 4.1.0
+      js-yaml: 4.1.1
       parse-json: 5.2.0
       path-type: 4.0.0
       typescript: 5.8.3
@@ -3248,15 +3252,6 @@ packages:
     resolution: {integrity: sha512-ROmzCKrTnOwybPcJApAA6WBWij23HVfGVNKqqrZpuyZOHqK2CwHSvpGuyt/UNNvaIjEd8X5IFGp4Mh+Ie1IHJQ==}
     engines: {node: '>=0.8'}
     hasBin: true
-    dev: true
-
-  /create-hash@1.1.3:
-    resolution: {integrity: sha512-snRpch/kwQhcdlnZKYanNF1m0RDlrCdSKQaH87w1FCFPVPNCQ/Il9QJKAX2jVBZddRdaHBMC+zXa9Gw9tmkNUA==}
-    dependencies:
-      cipher-base: 1.0.6
-      inherits: 2.0.4
-      ripemd160: 2.0.1
-      sha.js: 2.4.12
     dev: true
 
   /create-hash@1.2.0:
@@ -3890,7 +3885,7 @@ packages:
       hasown: 2.0.2
       is-core-module: 2.16.1
       is-glob: 4.0.3
-      minimatch: 3.1.2
+      minimatch: 3.1.5
       object.fromentries: 2.0.8
       object.groupby: 1.0.3
       object.values: 1.2.1
@@ -4013,11 +4008,11 @@ packages:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       is-path-inside: 3.0.3
-      js-yaml: 4.1.0
+      js-yaml: 4.1.1
       json-stable-stringify-without-jsonify: 1.0.1
       levn: 0.4.1
       lodash.merge: 4.6.2
-      minimatch: 3.1.2
+      minimatch: 3.1.5
       natural-compare: 1.4.0
       optionator: 0.9.4
       strip-ansi: 6.0.1
@@ -4127,7 +4122,7 @@ packages:
       create-hmac: 1.1.7
       hash.js: 1.1.7
       keccak: 3.0.4
-      pbkdf2: 3.1.3
+      pbkdf2: 3.1.5
       randombytes: 2.1.0
       safe-buffer: 5.2.1
       scrypt-js: 3.0.1
@@ -4228,8 +4223,8 @@ packages:
       safe-buffer: 5.2.1
     dev: true
 
-  /exponential-backoff@3.1.2:
-    resolution: {integrity: sha512-8QxYTVXUkuy7fIIoitQkPwGonB8F3Zj8eEO8Sqg9Zv/bkI7RJAzowee4gr81Hak/dUTpA2Z7VfQgoijjPNlUZA==}
+  /exponential-backoff@3.1.3:
+    resolution: {integrity: sha512-ZgEeZXj30q+I0EN+CbSSpIyPaJ5HVQD18Z1m+u1FXbAeT94mr1zw50q4q6jiiC447Nl/YTcIYSAftiGqetwXCA==}
     dev: true
 
   /express@4.21.2:
@@ -4464,8 +4459,8 @@ packages:
     resolution: {integrity: sha512-H5KQDspykdHuztLTg+ajGN0Z2qUjcEf3Ybxc6hLt0k7/zPkn29XnKnxlBPyW2XIddWrGaJBzBl4VLYOtk39yZg==}
     dev: true
 
-  /fp-ts@2.16.10:
-    resolution: {integrity: sha512-vuROzbNVfCmUkZSUbnWSltR1sbheyQbTzug7LB/46fEa1c0EucLeBaCEUE0gF3ZGUGBt9lVUiziGOhhj6K1ORA==}
+  /fp-ts@2.16.11:
+    resolution: {integrity: sha512-LaI+KaX2NFkfn1ZGHoKCmcfv7yrZsC3b8NtWsTVQeHkq4F27vI5igUuO53sxqDEa2gNQMHFPmpojDw/1zmUK7w==}
     dev: true
 
   /fresh@0.5.2:
@@ -4628,12 +4623,12 @@ packages:
 
   /glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     dependencies:
       fs.realpath: 1.0.0
       inflight: 1.0.6
       inherits: 2.0.4
-      minimatch: 3.1.2
+      minimatch: 3.1.5
       once: 1.4.0
       path-is-absolute: 1.0.1
     dev: true
@@ -4641,19 +4636,19 @@ packages:
   /glob@8.1.0:
     resolution: {integrity: sha512-r8hpEjiQEYlF2QU0df3dS+nxxSIreXQS1qRhMJM0Q5NDdR386C7jb7Hwwod8Fgiuex+k0GFjgft18yvxm5XoCQ==}
     engines: {node: '>=12'}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     dependencies:
       fs.realpath: 1.0.0
       inflight: 1.0.6
       inherits: 2.0.4
-      minimatch: 5.1.6
+      minimatch: 5.1.9
       once: 1.4.0
     dev: true
 
   /global@4.4.0:
     resolution: {integrity: sha512-wv/LAoHdRE3BeTGz53FAamhGlPLhlssK45usmGFThIi4XqnBmjKQ16u+RNbP7WvigRZDxUsM0J3gcQ5yicaL0w==}
     dependencies:
-      min-document: 2.19.0
+      min-document: 2.19.2
       process: 0.11.10
     dev: true
 
@@ -4812,7 +4807,7 @@ packages:
       fs-extra: 10.1.0
       match-all: 1.2.7
       murmur-128: 0.2.1
-      qs: 6.14.0
+      qs: 6.15.0
       zksync-ethers: 5.10.0(ethers@5.8.0)
     transitivePeerDependencies:
       - bufferutil
@@ -4856,7 +4851,7 @@ packages:
       io-ts: 1.10.4
       json-stream-stringify: 3.1.6
       keccak: 3.0.4
-      lodash: 4.17.21
+      lodash: 4.17.23
       micro-eth-signer: 0.14.0
       mnemonist: 0.38.5
       mocha: 10.8.2
@@ -4921,12 +4916,6 @@ packages:
       has-symbols: 1.1.0
     dev: true
 
-  /hash-base@2.0.2:
-    resolution: {integrity: sha512-0TROgQ1/SxE6KmxWSvXHvRj90/Xo1JvZShofnYF+f6ZsGtR4eES7WfrQzPalmyagfKZCXpVnitiRebZulWsbiw==}
-    dependencies:
-      inherits: 2.0.4
-    dev: true
-
   /hash-base@3.1.0:
     resolution: {integrity: sha512-1nmYp/rhMDiE7AYkDw+lLwlAzz0AntGIe51F3RfFfEqyQ3feY2eI/NcwC6umIQVOASPMsWJLJScWKSSvzL9IVA==}
     engines: {node: '>=4'}
@@ -4934,6 +4923,16 @@ packages:
       inherits: 2.0.4
       readable-stream: 3.6.2
       safe-buffer: 5.2.1
+    dev: true
+
+  /hash-base@3.1.2:
+    resolution: {integrity: sha512-Bb33KbowVTIj5s7Ked1OsqHUeCpz//tPwR+E2zJgJKo9Z5XolZ9b6bdUgjmYlwnWhoOQKoTd1TYToZGn5mAYOg==}
+    engines: {node: '>= 0.8'}
+    dependencies:
+      inherits: 2.0.4
+      readable-stream: 2.3.8
+      safe-buffer: 5.2.1
+      to-buffer: 1.2.1
     dev: true
 
   /hash.js@1.1.7:
@@ -5127,7 +5126,7 @@ packages:
       code-excerpt: 3.0.0
       indent-string: 4.0.0
       is-ci: 2.0.0
-      lodash: 4.17.21
+      lodash: 4.17.23
       patch-console: 1.0.0
       react: 17.0.2
       react-devtools-core: 4.28.5
@@ -5428,6 +5427,10 @@ packages:
       get-intrinsic: 1.3.0
     dev: true
 
+  /isarray@1.0.0:
+    resolution: {integrity: sha512-VLghIWNM6ELQzo7zwmcg0NmTVyWKYjvIeM83yjp0wRDTmUnrM678fQbcKBo6n2CJEF0szoG//ytg+TKla89ALQ==}
+    dev: true
+
   /isarray@2.0.5:
     resolution: {integrity: sha512-xHjhDr3cNBK0BzdUJSPXZntQUx/mwMS5Rw4A7lPJ90XGAO6ISP/ePDNuo0vhqOZU+UD5JoodwCAAoZQd3FeAKw==}
     dev: true
@@ -5452,8 +5455,8 @@ packages:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
     dev: true
 
-  /js-yaml@4.1.0:
-    resolution: {integrity: sha512-wpxZs9NoxZaJESJGIZTyDEaYpl0FKSA+FB9aJiyemKhMwkxQg63h4T1KJgUGHpTqPDNRcmmYLugrRjJlBtWvRA==}
+  /js-yaml@4.1.1:
+    resolution: {integrity: sha512-qQKT4zQxXl8lLwBtHMWwaTcGfFOZviOJet3Oy/xmGk2gZH677CJM9EvtfdSkgWcATZhj/55JZ0rmy3myCT5lsA==}
     hasBin: true
     dependencies:
       argparse: 2.0.1
@@ -5607,8 +5610,8 @@ packages:
     resolution: {integrity: sha512-jttmRe7bRse52OsWIMDLaXxWqRAmtIUccAQ3garviCqJjafXOfNMO0yMfNpdD6zbGaTU0P5Nz7e7gAT6cKmJRw==}
     dev: true
 
-  /lodash@4.17.21:
-    resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
+  /lodash@4.17.23:
+    resolution: {integrity: sha512-LgVTMpQtIopCi79SJeDiP0TfWi5CNEc/L/aRdTh3yIvmZXTnheWpKjSZhnvMl8iXbC1tFg9gdHHDMLoV7CnG+w==}
     dev: true
 
   /log-symbols@4.1.0:
@@ -5789,8 +5792,8 @@ packages:
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
     dev: true
 
-  /min-document@2.19.0:
-    resolution: {integrity: sha512-9Wy1B3m3f66bPPmU5hdA4DR4PB2OfDU/+GS3yAB7IQozE3tqXaVv2zOjgla7MEGSRv95+ILmOuvhLkOK6wJtCQ==}
+  /min-document@2.19.2:
+    resolution: {integrity: sha512-8S5I8db/uZN8r9HSLFVWPdJCvYOejMcEC82VIzNUc6Zkklf/d1gg2psfE79/vyhWOj4+J8MtwmoOz3TmvaGu5A==}
     dependencies:
       dom-walk: 0.1.2
     dev: true
@@ -5803,21 +5806,21 @@ packages:
     resolution: {integrity: sha512-JIYlbt6g8i5jKfJ3xz7rF0LXmv2TkDxBLUkiBeZ7bAx4GnnNMr8xFpGnOxn6GhTEHx3SjRrZEoU+j04prX1ktg==}
     dev: true
 
-  /minimatch@3.1.2:
-    resolution: {integrity: sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==}
+  /minimatch@3.1.5:
+    resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
     dependencies:
       brace-expansion: 1.1.12
     dev: true
 
-  /minimatch@5.1.6:
-    resolution: {integrity: sha512-lKwV/1brpG6mBUFHtb7NUmtABCb2WZZmm2wNiOA5hAb8VdCS4B3dtMWyvcoViccwAW/COERjXLt0zP1zXUN26g==}
+  /minimatch@5.1.9:
+    resolution: {integrity: sha512-7o1wEA2RyMP7Iu7GNba9vc0RWWGACJOCZBJX2GJWip0ikV+wcOsgVuY9uE8CPiyQhkGFSlhuSkZPavN7u1c2Fw==}
     engines: {node: '>=10'}
     dependencies:
       brace-expansion: 2.0.2
     dev: true
 
-  /minimatch@9.0.5:
-    resolution: {integrity: sha512-G6T0ZX48xgozx7587koeX9Ys2NYy6Gmv//P89sEte9V9whIapMNF4idKxnW2QtCcLiTWlb/wfCabAtAFWhhBow==}
+  /minimatch@9.0.9:
+    resolution: {integrity: sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==}
     engines: {node: '>=16 || 14 >=14.17'}
     dependencies:
       brace-expansion: 2.0.2
@@ -5881,9 +5884,9 @@ packages:
       find-up: 5.0.0
       glob: 8.1.0
       he: 1.2.0
-      js-yaml: 4.1.0
+      js-yaml: 4.1.1
       log-symbols: 4.1.0
-      minimatch: 5.1.6
+      minimatch: 5.1.9
       ms: 2.1.3
       serialize-javascript: 6.0.2
       strip-json-comments: 3.1.1
@@ -6298,13 +6301,13 @@ packages:
     resolution: {integrity: sha512-Dp6zGqpTdETdR63lehJYPeIOqpiNBNtc7BpWSLrOje7UaIsE5aY92r/AunQA7rsXvet3lrJ3JnZX29UPTKXyKQ==}
     dev: true
 
-  /pbkdf2@3.1.3:
-    resolution: {integrity: sha512-wfRLBZ0feWRhCIkoMB6ete7czJcnNnqRpcoWQBLqatqXXmelSRqfdDK4F3u9T2s2cXas/hQJcryI/4lAL+XTlA==}
-    engines: {node: '>=0.12'}
+  /pbkdf2@3.1.5:
+    resolution: {integrity: sha512-Q3CG/cYvCO1ye4QKkuH7EXxs3VC/rI1/trd+qX2+PolbaKG0H+bgcZzrTt96mMyRtejk+JMCiLUn3y29W8qmFQ==}
+    engines: {node: '>= 0.10'}
     dependencies:
-      create-hash: 1.1.3
+      create-hash: 1.2.0
       create-hmac: 1.1.7
-      ripemd160: 2.0.1
+      ripemd160: 2.0.3
       safe-buffer: 5.2.1
       sha.js: 2.4.12
       to-buffer: 1.2.1
@@ -6388,6 +6391,10 @@ packages:
     hasBin: true
     dev: true
 
+  /process-nextick-args@2.0.1:
+    resolution: {integrity: sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==}
+    dev: true
+
   /process@0.11.10:
     resolution: {integrity: sha512-cdGef/drWFoydD1JsMzuFf8100nZl+GT+yacc2bEced5f9Rjk4z+WtFUTBu9PhOi9j/jfmBPu0mMEY4wIdAF8A==}
     engines: {node: '>= 0.6.0'}
@@ -6451,15 +6458,15 @@ packages:
       side-channel: 1.1.0
     dev: true
 
-  /qs@6.14.0:
-    resolution: {integrity: sha512-YWWTjgABSKcvs/nWBi9PycY/JiPJqOD4JA6o9Sej2AtvSGarXxKC3OQSk4pAarbdQlKAh5D4FCQkJNkW+GAn3w==}
+  /qs@6.15.0:
+    resolution: {integrity: sha512-mAZTtNCeetKMH+pSjrb76NAM8V9a05I9aBZOHztWy/UqcJdQYNsf59vrRKWnojAT9Y+GbIvoTBC++CPHqpDBhQ==}
     engines: {node: '>=0.6'}
     dependencies:
       side-channel: 1.1.0
     dev: true
 
-  /qs@6.5.3:
-    resolution: {integrity: sha512-qxXIEh4pCGfHICj1mAJQ2/2XVZkjCDTcEgfoSQxc/fYivUZxTkk7L3bDBJSoNrEzXI17oUO5Dp07ktqE5KzczA==}
+  /qs@6.5.5:
+    resolution: {integrity: sha512-mzR4sElr1bfCaPJe7m8ilJ6ZXdDaGoObcYR0ZHSsktM/Lt21MVHj5De30GQH2eiZ1qGRTO7LCAzQsUeXTNexWQ==}
     engines: {node: '>=0.6'}
     dev: true
 
@@ -6546,6 +6553,18 @@ packages:
       object-assign: 4.1.1
     dev: true
 
+  /readable-stream@2.3.8:
+    resolution: {integrity: sha512-8p0AUk4XODgIewSi0l8Epjs+EVnWiK7NoDIEGU0HhE7+ZyY8D1IMY7odu5lRrFXGg71L15KG8QrPmum45RTtdA==}
+    dependencies:
+      core-util-is: 1.0.3
+      inherits: 2.0.4
+      isarray: 1.0.0
+      process-nextick-args: 2.0.1
+      safe-buffer: 5.1.2
+      string_decoder: 1.1.1
+      util-deprecate: 1.0.2
+    dev: true
+
   /readable-stream@3.6.2:
     resolution: {integrity: sha512-9u/sniCrY3D5WdsERHzHE4G2YCXqoG5FTHUiCC4SIbr6XcLZBY05ya9EKjYek9O5xOAwjGq+1JdGBAS7Q9ScoA==}
     engines: {node: '>= 6'}
@@ -6627,7 +6646,7 @@ packages:
       mime-types: 2.1.35
       oauth-sign: 0.9.0
       performance-now: 2.1.0
-      qs: 6.5.3
+      qs: 6.5.5
       safe-buffer: 5.2.1
       tough-cookie: 2.5.0
       tunnel-agent: 0.6.0
@@ -6707,17 +6726,18 @@ packages:
       glob: 7.2.3
     dev: true
 
-  /ripemd160@2.0.1:
-    resolution: {integrity: sha512-J7f4wutN8mdbV08MJnXibYpCOPHR+yzy+iQ/AsjMv2j8cLavQ8VGagDFUwwTAdF8FmRKVeNpbTTEwNHCW1g94w==}
-    dependencies:
-      hash-base: 2.0.2
-      inherits: 2.0.4
-    dev: true
-
   /ripemd160@2.0.2:
     resolution: {integrity: sha512-ii4iagi25WusVoiC4B4lq7pbXfAp3D9v5CwfkY33vffw2+pkDjY1D8GaN7spsxvCSx8dkPqOZCEZyfxcmJG2IA==}
     dependencies:
       hash-base: 3.1.0
+      inherits: 2.0.4
+    dev: true
+
+  /ripemd160@2.0.3:
+    resolution: {integrity: sha512-5Di9UC0+8h1L6ZD2d7awM7E/T4uA1fJRlx6zk/NvdCCVEoAnFqvHmCuNeIKoCeIixBX/q8uM+6ycDvF8woqosA==}
+    engines: {node: '>= 0.8'}
+    dependencies:
+      hash-base: 3.1.2
       inherits: 2.0.4
     dev: true
 
@@ -7059,9 +7079,9 @@ packages:
       fast-diff: 1.3.0
       glob: 8.1.0
       ignore: 5.3.2
-      js-yaml: 4.1.0
+      js-yaml: 4.1.1
       latest-version: 7.0.0
-      lodash: 4.17.21
+      lodash: 4.17.23
       pluralize: 8.0.0
       semver: 7.7.2
       strip-ansi: 6.0.1
@@ -7207,6 +7227,12 @@ packages:
       call-bind: 1.0.8
       define-properties: 1.2.1
       es-object-atoms: 1.1.1
+    dev: true
+
+  /string_decoder@1.1.1:
+    resolution: {integrity: sha512-n/ShnvDi6FHbbVfviro+WojiFzv+s8MPMHBczVePfUpDJLwoLT0ht1l4YwBCbi8pJAveEEdnkHyPyTP/mzRfwg==}
+    dependencies:
+      safe-buffer: 5.1.2
     dev: true
 
   /string_decoder@1.3.0:
@@ -8352,4 +8378,8 @@ packages:
 
   /zod@3.25.71:
     resolution: {integrity: sha512-BsBc/NPk7h8WsUWYWYL+BajcJPY8YhjelaWu2NMLuzgraKAz4Lb4/6K11g9jpuDetjMiqhZ6YaexFLOC0Ogi3Q==}
+    dev: true
+
+  /zod@3.25.76:
+    resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
     dev: true
